@@ -1,70 +1,80 @@
-# Getting Started with Create React App
+# Think&Code - Frontend
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This is the frontend repository for the **Think&Code** platform, a web application built in React to assist competitive programming students at the Federal University of Uberlândia - Monte Carmelo Campus (UFU-MC).
 
-## Available Scripts
+The platform offers personalized tools, such as problem recommendations and AI-powered study plans, to help students improve their skills for competitions like the SBC Programming Marathon and the ICPC.
 
-In the project directory, you can run:
+## Key Features
 
-### `npm start`
+-   **Secure Authentication:** User registration and login system with JWT tokens.
+-   **Public Homepage:** An informative landing page to introduce the project to new users.
+-   **User Dashboard:** A personalized start page for logged-in users with quick access to all features.
+-   **Problem Recommendations:** A system that analyzes the user's submission history and recommends new problems to practice, focusing on their weak points.
+-   **AI-Powered Study Plans:** Generation of custom study plans using a language model (Ollama) to guide the user's learning path.
+-   **Profile Management:** Users can view their performance statistics, sync submissions from the Codeforces platform, and edit their personal data and learning goals.
+-   **Responsive Design:** The interface is adapted to work on desktops, tablets, and mobile devices.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Built With
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+-   **[React.js](https://reactjs.org/):** The main library for building the user interface.
+-   **[React Router](https://reactrouter.com/):** for route and navigation management.
+-   **[Axios](https://axios-http.com/):** To make HTTP requests to the backend.
+-   **[React Markdown](https://github.com/remarkjs/react-markdown):** To render the study plans generated in Markdown format.
+-   **[Framer Motion](https://www.framer.com/motion/):** For smooth animations and transitions in the UI.
 
-### `npm test`
+## Getting Started
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Follow these instructions to get a copy of the project up and running on your local machine for development and testing purposes.
 
-### `npm run build`
+### Prerequisites
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+-   **Node.js:** Version 16.x or higher.
+-   **npm:** (usually installed with Node.js).
+-   **Running Backend:** The [Marathon DB backend server](https://github.com/your-username/marathon-db-backend) (replace with your backend repo link) must be running on port `8080`.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Installation
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1.  **Clone the repo:**
+    ```sh
+    git clone [https://github.com/jkakemi/marathon-db-frontend.git](https://github.com/jkakemi/marathon-db-frontend.git)
+    ```
 
-### `npm run eject`
+2.  **Navigate to the project directory:**
+    ```sh
+    cd marathon-db-frontend
+    ```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+3.  **Install dependencies:**
+    ```sh
+    npm install
+    ```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+4.  **Set up environment variables:**
+    -   Create a file named `.env` in the project root.
+    -   Add the following line, pointing to your backend's URL:
+        ```
+        REACT_APP_API_URL=http://localhost:8080/api
+        ```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+5.  **Start the development server:**
+    ```sh
+    npm start
+    ```
+    The application will be available at [http://localhost:3000](http://localhost:3000).
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Project Structure
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```
+/
+├── public/           # Static files, including index.html and favicons
+├── src/
+│   ├── assets/       # Images and other media assets
+│   ├── components/   # Reusable React components (Navbar, Footer, etc.)
+│   ├── context/      # Authentication Context (AuthContext)
+│   ├── pages/        # Components representing full pages
+│   └── services/     # API calls and configuration (Axios)
+├── .env              # Environment variables file (NOT versioned)
+├── .gitignore        # Files and folders ignored by Git
+├── package.json      # Project dependencies and scripts
+└── README.md         # This file
+```
