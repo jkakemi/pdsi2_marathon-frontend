@@ -1,0 +1,23 @@
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.5rem;
+}
+
+.home-card {
+    text-decoration: none;
+    color: var(--text-dark);
+}
+
+.home-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.75rem;
+}
+
+.home-card p {
+    line-height: 1.6;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}

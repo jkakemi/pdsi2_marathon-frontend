@@ -1,0 +1,95 @@
+.study-plan-page {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 1.5rem;
+    align-items: flex-start;
+}
+
+.study-plan-sidebar {
+    position: sticky;
+    top: 2rem;
+}
+.study-plan-sidebar button.btn-primary {
+    width: 100%;
+    margin-bottom: 1rem;
+}
+.plans-list {
+    margin-top: 1rem;
+}
+
+.plan-item {
+    display: flex; 
+    align-items: center; 
+    padding: 1rem;
+    margin-bottom: 0.5rem;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    transition: background-color 0.2s ease;
+}
+.plan-item.active {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    border-color: var(--primary-color);
+}
+.plan-item.active .delete-btn {
+    color: var(--text-light);
+}
+
+.plan-item-text {
+    flex-grow: 1; 
+    min-width: 0; 
+    cursor: pointer;
+}
+.plan-item-text small {
+    display: block;
+    margin-top: 4px;
+    opacity: 0.8;
+}
+
+.delete-btn {
+    flex-shrink: 0;
+    margin-left: 1rem; 
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #dc3545;
+    padding: 5px;
+    opacity: 0.6;
+    transition: opacity 0.2s ease;
+}
+.plan-item:hover .delete-btn {
+    opacity: 1;
+}
+.plan-item.active .delete-btn {
+    color: var(--text-light);
+}
+
+.markdown-content h1, .markdown-content h2, .markdown-content h3 {
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.markdown-content p {
+    line-height: 1.7;
+    margin-bottom: 1rem;
+}
+
+.markdown-content ul, .markdown-content ol {
+    margin-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.markdown-content code {
+    background-color: #e9ecef;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+@media screen and (max-width: 960px) {
+    .study-plan-page {
+        grid-template-columns: 1fr;
+    }
+    .study-plan-sidebar {
+        position: static;
+    }
+}

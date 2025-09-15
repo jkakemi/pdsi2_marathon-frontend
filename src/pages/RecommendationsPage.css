@@ -1,0 +1,57 @@
+.loading-text {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-top: 2rem;
+}
+
+.recommendations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1.5rem;
+}
+
+.problem-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.problem-card h4 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.problem-source {
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.tags-container {
+    margin-bottom: 1.5rem;
+    flex-grow: 1; 
+}
+
+.tag {
+    display: inline-block;
+    background-color: #e9ecef;
+    color: var(--text-dark);
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    margin-right: 5px;
+    margin-bottom: 5px;
+}
+
+.problem-link {
+    text-decoration: none;
+    color: var(--text-light);
+    background-color: var(--text-dark);
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-align: center;
+    transition: background-color 0.2s ease;
+}
+
+.problem-link:hover {
+    background-color: var(--primary-color);
+}

@@ -1,0 +1,49 @@
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); 
+    gap: 1.5rem;
+}
+
+.profile-form-container h3, .profile-stats-container h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+.profile-form-container p {
+    margin-bottom: 1.5rem;
+    color: #6c757d;
+}
+
+.profile-form div {
+    margin-bottom: 1rem;
+}
+
+.profile-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.profile-form input, .profile-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.profile-form button {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.form-message {
+    margin-top: 1rem;
+    text-align: center;
+}
+
+@media screen and (max-width: 960px) {
+    .profile-grid {
+        grid-template-columns: 1fr; 
+    }
+}
